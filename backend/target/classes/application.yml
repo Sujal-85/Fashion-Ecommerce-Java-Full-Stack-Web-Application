@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: ecommerce-backend
+
+  data:
+    mongodb:
+      uri: mongodb+srv://<YOUR_DB_USERNAME>:<YOUR_DB_PASSWORD>@<YOUR_CLUSTER_NAME>.mongodb.net/?appName=<YOUR_APP_NAME>
+      database: <YOUR_DATABASE_NAME>
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8082
+
+app:
+  jwt:
+    secret: <YOUR_BASE64_JWT_SECRET>
+    expirationMs: 86400000  # 1 day
+
+logging:
+  level:
+    root: INFO
+    org.springframework.security: INFO
